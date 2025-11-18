@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Seacargos{% endblock %}</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #020617;
+            padding: 16px 32px;
+            border-bottom: 1px solid #1e293b;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+        main {
+            padding: 24px 32px 40px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+            background: #020617;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #1e293b;
+            font-size: 14px;
+        }
+        th {
+            background: #0f172a;
+            font-weight: 600;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        .status {
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            display: inline-block;
+        }
+        .status-in_transit { background: #1d4ed8; }
+        .status-delivered  { background: #15803d; }
+        .status-delayed    { background: #b91c1c; }
+        .muted {
+            color: #9ca3af;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Seacargos · Shipments</h1>
+</header>
+<main>
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>
